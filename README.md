@@ -14,7 +14,7 @@ This repository holds the standalone `.sql` scripts behind my weekly **SQL Satur
 | # | Date | Topic | Dialect | Script | Write-Up |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 01 | 2026-11-28 | OR vs IN (and AND/OR precedence) | MySQL | [01-or-vs-in.sql](./2026/01-or-vs-in.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-01.php) |
-| 02 | 2026-12-05| COUNT(primary_key) vs COUNT(nullable_column) | MySQL | [01-or-vs-in.sql](./2026/01-or-vs-in.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-02.php) |
+| 02 | 2026-12-05| COUNT(primary_key) vs COUNT(nullable_column) | MySQL | [COUNT(primary_key)](.COUNT(primary_key).sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-02.php) |
 
 ---
 
