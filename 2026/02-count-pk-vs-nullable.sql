@@ -14,7 +14,7 @@
 --   use COUNT(*), not the column you're checking.
 --
 -- Data:
---   Run against mavenmovies.film for the no-NULL results, or against
+--   Run against film table for the no-NULL results, or against
 --   sql_saturday_02.film (created by sql_saturday_02_sample.sql) to
 --   see the NULL bucket with 15 unrated films.
 
