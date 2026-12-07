@@ -2,7 +2,7 @@
 
 One business question, one query, one takeaway, every week.
 
-This repository holds the standalone `.sql` scripts behind my weekly **SQL Saturday** series—focusing on clean query patterns, logic traps, and source-level data quality checks across **MySQL** and **PostgreSQL**.
+This repository holds the standalone `.sql` scripts behind my weekly **SQL Saturday** series, focusing on clean query patterns, logic traps, and source-level data quality checks across **MySQL** and **PostgreSQL**.
 
 * **Full write-ups & context:** [DataNorth Analytics](https://datanorthanalytics.ca)
 * **Updates & discussion:** [Bluesky](https://bsky.app/profile/shawncarron.bsky.social) | [LinkedIn](https://www.linkedin.com/in/shawncarron/)
@@ -24,7 +24,9 @@ This repository holds the standalone `.sql` scripts behind my weekly **SQL Satur
 sql-saturday/
 ├── README.md
 └── 2026/
-    └── 01-or-vs-in.sql
+    ├── 01-or-vs-in.sql
+    ├── 02-count-pk-vs-nullable.sql
+    └── sql_saturday_02_sample.sql
 ```
 
 ## How Each Script Is Structured
