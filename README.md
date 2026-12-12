@@ -13,9 +13,9 @@ This repository holds the standalone `.sql` scripts behind my weekly **SQL Satur
 
 | # | Date | Topic | Dialect | Script | Write-Up |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 01 | 2026-11-28 | OR vs IN (and AND/OR precedence) | MySQL | [01-or-vs-in.sql](./2026/01-or-vs-in.sql) | [Read Post](https://datanorthanalytics.ca) |
-| 02 | 2026-12-05 | COUNT(primary_key) vs COUNT(nullable_column) | MySQL | [02-count-pk-vs-nullable.sql](./2026/02-count-pk-vs-nullable.sql) | [Read Post](https://datanorthanalytics.ca) |
-
+| 01 | 2026-11-28 | OR vs IN (and AND/OR precedence) | MySQL | [01-or-vs-in.sql](./2026/01-or-vs-in.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-01.php) |
+| 02 | 2026-12-05 | COUNT(primary_key) vs COUNT(nullable_column) | MySQL | [02-count-pk-vs-nullable.sql](./2026/02-count-pk-vs-nullable.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-02.php) |
+| 03 | 2026-12-12 | Catching Disguised NULLs: GROUP BY vs IS NULL | PostgreSQL | [03-group-by-vs-is-null.sql](./2026/03-group-by-vs-is-null.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-03.php) |
 ---
 
 ## Repo Structure
@@ -26,7 +26,7 @@ sql-saturday/
 └── 2026/
     ├── 01-or-vs-in.sql
     ├── 02-count-pk-vs-nullable.sql
-    └── 03-
+    └── 03-group-by-vs-is-null.sql
 ```
 
 ## How Each Script Is Structured
