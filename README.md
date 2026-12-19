@@ -16,7 +16,7 @@ This repository holds the standalone `.sql` scripts behind my weekly **SQL Satur
 | 01 | 2026-11-28 | OR vs IN (and AND/OR precedence) | MySQL | [01-or-vs-in.sql](./2026/01-or-vs-in.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-01.php) |
 | 02 | 2026-12-05 | COUNT(primary_key) vs COUNT(nullable_column) | MySQL | [02-count-pk-vs-nullable.sql](./2026/02-count-pk-vs-nullable.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-02.php) |
 | 03 | 2026-12-12 | Catching Disguised NULLs: GROUP BY vs IS NULL | PostgreSQL | [03-group-by-vs-is-null.sql](./2026/03-group-by-vs-is-null.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-03.php) |
----
+| 04 | 2026-12-19 | Cleaning Messy Survey Data (Part 1): Safe Copies, Strings, CASE & Dates | PostgreSQL | [04-cleaning-survey-data-part-1.sql](./2026/04-cleaning-survey-data-part-1.sql) | [Read Post](https://datanorthanalytics.ca/notebook/sqlsaturday-04.php) |
 
 ## Repo Structure
 
@@ -26,7 +26,8 @@ sql-saturday/
 └── 2026/
     ├── 01-or-vs-in.sql
     ├── 02-count-pk-vs-nullable.sql
-    └── 03-group-by-vs-is-null.sql
+    ├── 03-group-by-vs-is-null.sql
+    └── 04-cleaning-survey-data-part-1.sql
 ```
 
 ## How Each Script Is Structured
